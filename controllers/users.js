@@ -30,7 +30,7 @@ export const contactMe = async(req, res) => {
                html: `
                <div style="margin-bottom: 10px;"><h1 style="color:#0e54dc">Emmanuel's Portfolio</h1></div>
                <p>Hello ${username}</p>
-               <p>Thank you for contacting us. We are happy to receive your message.</p>
+               <p>Thank you for contacting us. We are happy to receive your message</p>
             <p>Your contact info:</p>
             <p>Your Name: ${username}</p>
             <p>Your Email: ${email}</p>
